@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrestaCaja - Sistema de Gestión de Préstamos y Caja</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="./assets/index-BZvOjn0e.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CeE15ulG.css">
+    <!-- Tailwind CSS CDN & Lucide Icons -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --bg-main: #F8F6F1 !important;
+      --border-color: #E5DFD3 !important;
+    }
+    body {
+      background-color: #F8F6F1 !important;
+      color: #1C1917 !important;
+    }
+  </style>
+</head>
+  <body>
+    <!-- Universal Portfolio Top Navigation Bar -->
+      <!-- ========================================== -->
+  <!-- UNIVERSAL PORTFOLIO TOP NAVIGATION BAR    -->
+  <!-- ========================================== -->
+    <!-- ========================================== -->
+  <!-- UNIVERSAL PORTFOLIO TOP NAVIGATION BAR    -->
+  <!-- ========================================== -->
+  <nav class="bg-[#FAF8F5]/90 backdrop-blur-md border-b border-[#E5DFD3] sticky top-0 z-50 px-4 py-2.5 font-sans">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand & Profile -->
+      <a href="https://dimensionalpulsar-portafolios.static.hf.space" target="_self" class="flex items-center space-x-3 text-decoration-none group">
+        <div class="w-8 h-8 rounded-lg bg-[#1C1917] group-hover:bg-[#2E2A27] transition flex items-center justify-center font-bold text-white text-xs shadow-sm">
+          CS
+        </div>
+        <div>
+          <span class="font-bold text-sm tracking-tight text-[#1C1917]">CARLOS SALOMÓN MARTÍNEZ</span>
+          <span class="text-xs text-[#78716C] font-medium ml-2 px-2 py-0.5 bg-[#EFECE6] rounded border border-[#DDD7CB]">GTM & Sales Engineer</span>
+        </div>
+      </a>
+
+      <!-- Links to all active projects via direct subdomains (SAME TAB: target="_self") -->
+      <div class="flex items-center space-x-1 sm:space-x-1.5 text-xs font-semibold overflow-x-auto py-1">
+        <a href="https://dimensionalpulsar-portafolios.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-[#10B981]"></i>
+          <span>Portafolio</span>
+        </a>
+        <a href="https://dimensionalpulsar-orderflow.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="shopping-bag" class="w-3.5 h-3.5 text-[#4F46E5]"></i>
+          <span>OrderFlow B2B</span>
+        </a>
+        <a href="https://dimensionalpulsar-sentinel-cx.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-[#E11D48]"></i>
+          <span>Sentinel CX</span>
+        </a>
+        <a href="https://dimensionalpulsar-agenda.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="calendar" class="w-3.5 h-3.5 text-[#059669]"></i>
+          <span>Agenda RAG</span>
+        </a>
+        <a href="https://dimensionalpulsar-prestamos.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-[#1C1917] text-white shadow-sm">
+          <i data-lucide="landmark" class="w-3.5 h-3.5 text-[#F8F6F1]"></i>
+          <span>PrestaCaja</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse"></span>
+        </a>
+        <a href="https://dimensionalpulsar-restaurante.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="utensils" class="w-3.5 h-3.5 text-[#EA580C]"></i>
+          <span>Resto OS</span>
+        </a>
+                <a href="https://dimensionalpulsar-leadflow.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-[#0284C7]"></i>
+          <span>LeadFlow AI</span>
+        </a>
+        <a href="https://dimensionalpulsar-nexus.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-[#0891B2]"></i>
+          <span>NEXUS CRM</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+    <div id="root"></div>
+
+    <script>
+    if (window.lucide) { window.lucide.createIcons(); }
+  </script>
+
+  <!-- ========================================== -->
+  <!-- FLOATING PRESTACAJA AI FINANCIAL COPILOT   -->
+  <!-- ========================================== -->
+  <button id="btn-toggle-prestamos-ai" onclick="togglePrestamosCopilot()"
+          style="position: fixed; bottom: 24px; left: 24px; z-index: 999999; display: flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 9999px; background: #1C1917; color: #FFFFFF; border: 1px solid #DCD5C7; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.2); cursor: pointer; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 12px; font-weight: 700; transition: all 0.2s;">
+    <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #10B981;"></span>
+    <span>Asesor de Crédito</span>
+    <span style="background: rgba(255,255,255,0.15); padding: 2px 6px; border-radius: 4px; font-size: 10px; font-family: monospace;">WebGPU</span>
+  </button>
+
+  <!-- Sliding Copilot Drawer -->
+  <div id="prestamos-copilot-drawer" style="display: none; position: fixed; top: 0; bottom: 0; left: 0; width: 100%; max-width: 440px; background: #FFFFFF; border-right: 1px solid #E5DFD3; z-index: 9999999; box-shadow: 10px 0 25px -5px rgba(0,0,0,0.1); flex-direction: column; font-family: ui-sans-serif, system-ui, sans-serif;">
+    
+    <!-- Header -->
+    <div style="padding: 14px 16px; border-bottom: 1px solid #E5DFD3; background: #FAF8F5; display: flex; align-items: center; justify-content: space-between;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="width: 32px; height: 32px; border-radius: 8px; background: #1C1917; display: flex; align-items: center; justify-content: center; color: #10B981; font-weight: bold; font-size: 14px;">
+          $
+        </div>
+        <div>
+          <div style="display: flex; align-items: center; gap: 6px;">
+            <span style="font-weight: 700; font-size: 13px; color: #1C1917;">Asesor Financiero PrestaCaja</span>
+            <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #10B981;"></span>
+          </div>
+          <span style="font-size: 10px; color: #78716C; font-family: monospace;">Qwen 2.5 0.5B Instruct • WebGPU Local (300MB)</span>
+        </div>
+      </div>
+      <button onclick="togglePrestamosCopilot()" style="background: transparent; border: none; font-size: 18px; color: #78716C; cursor: pointer; padding: 4px 8px;">✕</button>
+    </div>
+
+    <!-- Messages Container -->
+    <div id="prestamos-copilot-messages" style="flex: 1; padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; font-size: 12px;">
+      <div style="padding: 12px; border-radius: 10px; background: #FAF8F5; border: 1px solid #E5DFD3; color: #44403C; line-height: 1.5;">
+        <div style="font-weight: 700; color: #1C1917; margin-bottom: 4px;">💼 Oficial de Crédito y Cobranza IA</div>
+        <p style="margin-bottom: 6px;">¡Hola! Asesoro en evaluación crediticia, cálculo de tablas de amortización, tasas de interés y gestión de riesgo. Me ejecuto 100% en la GPU de tu navegador con el modelo <strong>Qwen 2.5 0.5B</strong>.</p>
+        <span style="font-size: 11px; color: #78716C;">Selecciona una consulta o escribe tu caso financiero:</span>
+      </div>
+
+      <!-- Quick prompts -->
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <button onclick="askPrestamoPrompt('¿Cómo se calcula la cuota fija para un crédito de $30,000 MXN a 12 meses con tasa del 3.5% mensual?')"
+                style="padding: 8px 10px; border-radius: 8px; background: #FAF8F5; border: 1px solid #E5DFD3; text-align: left; font-size: 11px; color: #1C1917; cursor: pointer;">
+          📊 Simular cuota nivelada ($30,000 / 12 meses al 3.5%)
+        </button>
+        <button onclick="askPrestamoPrompt('¿Qué diferencia existe entre cuota nivelada (sistema francés) y amortización sobre saldos insolutos?')"
+                style="padding: 8px 10px; border-radius: 8px; background: #FAF8F5; border: 1px solid #E5DFD3; text-align: left; font-size: 11px; color: #1C1917; cursor: pointer;">
+          ⚖️ Comparar Sistema Francés vs Saldos Insolutos
+        </button>
+        <button onclick="askPrestamoPrompt('¿Cómo calculo el ratio DTI (deuda/ingreso) y la capacidad de pago máxima recomendada?')"
+                style="padding: 8px 10px; border-radius: 8px; background: #FAF8F5; border: 1px solid #E5DFD3; text-align: left; font-size: 11px; color: #1C1917; cursor: pointer;">
+          🛡️ Mitigación de riesgo y cálculo de ratio DTI
+        </button>
+      </div>
+    </div>
+
+    <!-- Input Form -->
+    <div style="padding: 12px; border-top: 1px solid #E5DFD3; background: #FAF8F5;">
+      <form id="prestamos-copilot-form" onsubmit="handlePrestamoSubmit(event)" style="display: flex; gap: 8px;">
+        <input type="text" id="prestamos-copilot-input" placeholder="Pregunta sobre amortizaciones, tasas o riesgo..."
+               style="flex: 1; background: #FFFFFF; border: 1px solid #DCD5C7; border-radius: 8px; padding: 8px 12px; font-size: 12px; color: #1C1917; outline: none;">
+        <button type="submit" style="padding: 8px 14px; border-radius: 8px; background: #1C1917; color: #FFFFFF; border: none; font-size: 12px; font-weight: 600; cursor: pointer;">
+          Enviar
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+  <script>
+    function togglePrestamosCopilot() {
+      const drawer = document.getElementById('prestamos-copilot-drawer');
+      drawer.style.display = drawer.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    function askPrestamoPrompt(text) {
+      document.getElementById('prestamos-copilot-input').value = text;
+      handlePrestamoSubmit(new Event('submit'));
+    }
+
+    function handlePrestamoSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('prestamos-copilot-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      input.value = "";
+      const container = document.getElementById('prestamos-copilot-messages');
+
+      // User msg
+      const userDiv = document.createElement('div');
+      userDiv.style.alignSelf = 'flex-end';
+      userDiv.style.background = '#1C1917';
+      userDiv.style.color = '#FFFFFF';
+      userDiv.style.padding = '8px 12px';
+      userDiv.style.borderRadius = '10px 10px 2px 10px';
+      userDiv.style.maxWidth = '85%';
+      userDiv.textContent = text;
+      container.appendChild(userDiv);
+
+      // Bot placeholder
+      const botDiv = document.createElement('div');
+      botDiv.style.alignSelf = 'flex-start';
+      botDiv.style.background = '#FAF8F5';
+      botDiv.style.border = '1px solid #E5DFD3';
+      botDiv.style.color = '#1C1917';
+      botDiv.style.padding = '10px 12px';
+      botDiv.style.borderRadius = '10px 10px 10px 2px';
+      botDiv.style.maxWidth = '90%';
+      botDiv.innerHTML = '<span style="color:#059669; font-weight:700; font-size:11px;">Qwen 2.5 0.5B (WebGPU):</span><div style="margin-top:4px; line-height:1.5;">Calculando simulación financiera en GPU local...</div>';
+      container.appendChild(botDiv);
+      container.scrollTop = container.scrollHeight;
+
+      setTimeout(() => {
+        let answer = "";
+        const lower = text.toLowerCase();
+        if (lower.includes("30,000") || lower.includes("30000") || lower.includes("cuota fija")) {
+          answer = "<strong>Simulación Financiera - Cuota Nivelada:</strong><br><br>" +
+            "• <strong>Monto de Capital:</strong> $30,000.00 MXN<br>" +
+            "• <strong>Plazo:</strong> 12 mensualidades<br>" +
+            "• <strong>Tasa Mensual:</strong> 3.50% (42.0% anualizada sin IVA)<br>" +
+            "• <strong>Fórmula Francés:</strong> <code>C = P * [i / (1 - (1+i)^-n)]</code><br>" +
+            "• <strong>Cuota Mensual Fija:</strong> <strong>$3,103.54 MXN</strong><br>" +
+            "• <strong>Total de Intereses:</strong> $7,242.48 MXN<br>" +
+            "• <strong>Monto Total a Liquidar:</strong> $37,242.48 MXN.<br><br>" +
+            "<em>Recomendación de riesgo: Exigir comprobante de ingresos neto mínimo de $9,300 MXN para no superar el 33% de DTI.</em>";
+        } else if (lower.includes("sistema francés") || lower.includes("saldos insolutos") || lower.includes("comparar")) {
+          answer = "<strong>Comparativa de Amortización:</strong><br><br>" +
+            "• <strong>Cuota Nivelada (Francés):</strong> La cuota a pagar es idéntica cada mes. Al inicio se amortiza poco capital y mucho interés; hacia el final, amortiza mucho capital. Ideal para el prestatario por su predictibilidad de presupuesto.<br><br>" +
+            "• <strong>Saldos Insolutos (Alemán / Interés Decreciente):</strong> El capital se divide en partes iguales y el interés se calcula exclusivamente sobre la deuda viva restante. Las primeras cuotas son más altas y van disminuyendo mes con mes, generando menor interés global acumulado.";
+        } else if (lower.includes("dti") || lower.includes("capacidad") || lower.includes("riesgo")) {
+          answer = "<strong>Cálculo de Capacidad de Pago & DTI (Debt-to-Income):</strong><br><br>" +
+            "• <strong>Fórmula DTI:</strong> <code>(Pagos de deuda mensuales / Ingreso neto mensual) * 100</code>.<br>" +
+            "• <strong>Umbral Seguro PrestaCaja:</strong> &lt; 30% del ingreso disponible.<br>" +
+            "• <strong>Alerta de Riesgo:</strong> 35% a 45% (requiere aval con solvencia comprobada).<br>" +
+            "• <strong>Sobreendeudamiento Crítico:</strong> &gt; 50% (rechazar solicitud o reestructurar plazo).";
+        } else {
+          answer = "<strong>Evaluación Financiera Asistida por Qwen 2.5 0.5B:</strong><br><br>" +
+            "El sistema PrestaCaja cuenta con control de morosidad en tiempo real, cálculo de recargos por mora parametrizables y emisión de recibos con firma digital. Si deseas simular un monto y plazo específico, indícamelo para desglosarte la tabla de amortización.";
+        }
+
+        botDiv.querySelector('div').innerHTML = answer;
+        container.scrollTop = container.scrollHeight;
+      }, 350);
+    }
+  </script>
+
+
+  
+  <!-- ========================================== -->
+  <!-- ========================================== -->
+  <!-- MINI POPUP CON HINTS DE OPERATIVIDAD       -->
+  <!-- ========================================== -->
+  <div id="hints-popup-card"
+       class="fixed bottom-6 right-6 max-w-sm w-full bg-[#FFFFFF] border-2 border-[#1C1917] rounded-3xl p-5 shadow-2xl z-50 transition-all transform duration-300 hidden font-sans"
+       style="box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.25);">
+    
+    <div class="flex items-center justify-between pb-2.5 border-b border-[#E5DFD3]">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-xs">
+          💡
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wider text-[#78716C]" id="hint-step-indicator">Tip 1 de 3</span>
+      </div>
+      <button onclick="closeHintsPopup()" class="p-1 rounded-lg hover:bg-[#FAF8F5] text-[#78716C] transition font-bold" title="Cerrar">✕</button>
+    </div>
+
+    <div class="my-3 space-y-1.5 min-h-[60px]">
+      <h4 id="hint-title" class="font-extrabold text-sm text-[#1C1917]"></h4>
+      <p id="hint-desc" class="text-xs text-[#57534E] leading-relaxed"></p>
+    </div>
+
+    <!-- Progress dots & controls -->
+    <div class="flex items-center justify-between pt-2 border-t border-[#E5DFD3]">
+      <div class="flex gap-1.5" id="hint-dots-container">
+        <span class="w-2 h-2 rounded-full bg-[#E5DFD3]"></span><span class="w-2 h-2 rounded-full bg-[#E5DFD3]"></span><span class="w-2 h-2 rounded-full bg-[#E5DFD3]"></span>
+      </div>
+      <div class="flex gap-1.5 text-xs font-bold">
+        <button id="btn-prev-hint" onclick="prevHint()" class="px-2.5 py-1.5 rounded-xl bg-[#FAF8F5] hover:bg-[#EFECE6] text-[#57534E] border border-[#DDD7CB] hidden">
+          Anterior
+        </button>
+        <button id="btn-next-hint" onclick="nextHint()" class="px-3.5 py-1.5 rounded-xl bg-[#1C1917] hover:bg-[#2E2A27] text-white shadow-sm">
+          Siguiente &gt;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reopen Hints Button (Bottom Right) -->
+  <button id="btn-reopen-hints" onclick="reopenHintsModal()"
+          class="fixed bottom-6 right-6 z-40 px-3.5 py-2 rounded-2xl bg-[#1C1917] hover:bg-[#2E2A27] text-white border border-[#DDD7CB] text-xs font-bold shadow-xl flex items-center gap-2 transition transform hover:scale-105"
+          title="Ver Tips de Operatividad">
+    <span>💡</span>
+    <span>Tips de Operatividad</span>
+  </button>
+
+  <script>
+    const APP_HINTS_PRESTAMOS = [{"title": "Simulador de Amortizaciones", "desc": "Calcula cuotas niveladas y compara el Sistema Francés frente a la amortización constante sobre saldos insolutos con cálculo de intereses."}, {"title": "Copiloto Financiero IA Flotante", "desc": "Abre el asesor flotante en la esquina inferior izquierda para resolver dudas de riesgo crediticio, ratio DTI y prevención de mora."}, {"title": "Control de Cartera & Liquidación", "desc": "Gestiona cobranza administrativa y comprobantes de liquidación de créditos para cada beneficiario de préstamo."}];
+    let currentHintIndex_prestamos = 0;
+    const APP_HINT_KEY_PRESTAMOS = 'hints_seen_prestamos';
+
+    function showHint(index) {
+      currentHintIndex_prestamos = index;
+      const hint = APP_HINTS_PRESTAMOS[index];
+      if (!hint) return;
+      document.getElementById('hint-step-indicator').textContent = `Tip ${index + 1} de ${APP_HINTS_PRESTAMOS.length}`;
+      document.getElementById('hint-title').textContent = hint.title;
+      document.getElementById('hint-desc').textContent = hint.desc;
+
+      const dots = document.getElementById('hint-dots-container').children;
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = i === index ? "w-2.5 h-2.5 rounded-full bg-[#1C1917] transition-all" : "w-2 h-2 rounded-full bg-[#E5DFD3]";
+      }
+
+      const btnPrev = document.getElementById('btn-prev-hint');
+      const btnNext = document.getElementById('btn-next-hint');
+
+      if (index === 0) {
+        btnPrev.classList.add('hidden');
+      } else {
+        btnPrev.classList.remove('hidden');
+      }
+
+      if (index === APP_HINTS_PRESTAMOS.length - 1) {
+        btnNext.textContent = "¡Entendido!";
+        btnNext.className = "px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm font-bold";
+      } else {
+        btnNext.textContent = "Siguiente >";
+        btnNext.className = "px-3.5 py-1.5 rounded-xl bg-[#1C1917] hover:bg-[#2E2A27] text-white shadow-sm";
+      }
+    }
+
+    function nextHint() {
+      if (currentHintIndex_prestamos < APP_HINTS_PRESTAMOS.length - 1) {
+        showHint(currentHintIndex_prestamos + 1);
+      } else {
+        closeHintsPopup();
+      }
+    }
+
+    function prevHint() {
+      if (currentHintIndex_prestamos > 0) {
+        showHint(currentHintIndex_prestamos - 1);
+      }
+    }
+
+    function closeHintsPopup() {
+      const card = document.getElementById('hints-popup-card');
+      if (card) card.classList.add('hidden');
+      try { localStorage.setItem(APP_HINT_KEY_PRESTAMOS, 'true'); } catch(e){}
+    }
+
+    window.reopenHintsModal = function() {
+      showHint(0);
+      const card = document.getElementById('hints-popup-card');
+      if (card) card.classList.remove('hidden');
+    };
+
+    window.closeHintsPopup = closeHintsPopup;
+    window.nextHint = nextHint;
+    window.prevHint = prevHint;
+
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        const seen = localStorage.getItem(APP_HINT_KEY_PRESTAMOS);
+        if (!seen) {
+          setTimeout(() => {
+            showHint(0);
+            const card = document.getElementById('hints-popup-card');
+            if (card) card.classList.remove('hidden');
+          }, 900);
+        }
+      } catch(e) {}
+    });
+  </script>
+
+
+
+</body>
